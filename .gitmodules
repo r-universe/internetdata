@@ -1,5 +1,7 @@
 [submodule ".registry"]
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
 	branch = HEAD
+[submodule "internetdata"]
+	path = internetdata
+	url = https://github.com/internetdata/sdk-r
